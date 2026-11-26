@@ -1,4 +1,5 @@
-# NutriAI — AI-Based Nutrition Analysis & Personalized Meal Planning
+# NutriAI – Smart Food Nutrition Calculator
+
 
 ## Problem Statement
 
